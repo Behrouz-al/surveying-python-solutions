@@ -1,0 +1,24 @@
+#Files
+s6_ex.py
+test.py
+f3s14test.py
+midterm1400_s1.py
+Makhzan.py
+sample_codes.py
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
