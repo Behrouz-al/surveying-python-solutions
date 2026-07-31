@@ -1,3 +1,11 @@
+## Acknowledgments
+
+The exercises implemented in this repository are based on the textbook:
+
+**[Least Square Adjustments and Hypothesis Testing ]**  
+by Professor [Masoud Mashhadi Hossainali]
+
+This repository was created independently for educational purposes to demonstrate Python implementations of the concepts presented in the book.
 # Least-Squares Adjustment for Geodesy and Surveying
 
 A collection of Python examples for learning and applying **least-squares adjustment** to geodetic and surveying problems. The scripts demonstrate several mathematical models, including parametric adjustment, condition equations, nonlinear iterative adjustment, the combined (Gauss–Helmert) model, weighted observations, stochastic constraints, and accuracy assessment.
