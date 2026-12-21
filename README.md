@@ -3,7 +3,7 @@
 The exercises implemented in this repository are based on the textbook:
 
 **Least Square Adjustments and Hypothesis Testing**  
-by Professor [Masoud Mashhadi Hossainali]
+by Professor Masoud Mashhadi Hossainali
 
 This repository was created independently for educational purposes to demonstrate Python implementations of the concepts presented in the book.
 # Least-Squares Adjustment for Geodesy and Surveying
